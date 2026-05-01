@@ -28,7 +28,7 @@ Instrucciones de uso
 
 Clonar con repo
 Abre tu terminal y ejecuta el siguiente comando para descargar el proyecto en tu PC:
-git clone https://github.com/VCR-Code
+git clone https://github.com/VCR-Code/js
 
 Ejecutar con Live Server
 *Luego de abrir VS Code
