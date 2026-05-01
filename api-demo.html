@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Rick and Morty - Buscador</title>
+  <link rel="stylesheet" href="css/app.css">
+  <link rel="stylesheet" href="css/estilos.css">
+
+  <style>
+    body { font-family: Arial, sans-serif; margin: 20px; background: #f9f9f9; }
+    h1 { text-align: center; }
+    #estado { text-align: center; font-weight: bold; margin: 20px; }
+    .buscador { text-align: center; margin-bottom: 20px; }
+    .buscador input { padding: 10px; width: 250px; border: 1px solid #ccc; border-radius: 5px; }
+    .tarjeta {
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      padding: 15px;
+      margin: 10px;
+      background: white;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      display: inline-block;
+      width: 200px;
+      vertical-align: top;
+      transition: transform 0.3s;
+      text-align: center;
+    }
+    .tarjeta:hover { transform: scale(1.05); }
+    .tarjeta img { width: 100%; border-radius: 8px; }
+    .tarjeta h3 { margin: 10px 0 5px; }
+  </style>
+</head>
+<body>
+  <h1>Personajes de Rick and Morty</h1>
+
+  <div class="buscador">
+    <input type="text" id="busqueda" placeholder="Buscar personaje...">
+  </div>
+
+  <div id="estado">Escribe al menos 3 caracteres para buscar</div>
+  <div id="contenedor"></div>
+
+  <script src="js/api-demo.js"></script>
+</body>
+</html>

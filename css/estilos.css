@@ -1,0 +1,42 @@
+/* Personalizaciones adicionales para cada mini-app */
+
+/* Productos */
+#productosContainer .producto {
+  border: 2px solid var(--color-primario);
+  font-weight: bold;
+}
+#productosContainer .producto:hover {
+  background: #f0f8ff;
+}
+
+/* To-Do App */
+#listaTareas li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+#listaTareas li.completada {
+  background: #e0ffe0;
+  color: var(--color-secundario);
+}
+#listaTareas .btn-eliminar {
+  background: #dc3545;
+}
+#listaTareas .btn-eliminar:hover {
+  background: #a71d2a;
+}
+
+/* API Demo */
+#contenedor .tarjeta {
+  border: 1px dashed var(--color-secundario);
+}
+#estado {
+  font-style: italic;
+  color: var(--color-secundario);
+}
+
+/* Buscador */
+.buscador input {
+  max-width: 300px;
+  margin-bottom: 15px;
+}
